@@ -1,25 +1,40 @@
 # competitive-programming-practice
 
-C++ олимпиадын бэлтгэл, эхлэн суралцагчид. Тэмцээн: 2027-01-10, 14:00, дунд ангилал.
+C++ эхлэн суралцагчдад зориулсан хичээл, дасгал. Бүгд монголоор.
+
+## Гэрийн дасгал
+
+- [Дасгал 1: нөхцөл ба давталт](homework/01-conditions-loops.md)
+- [Дасгал 2: while ба string](homework/02-while-string.md)
+- [Хэвлэх хувилбар (PDF)](homework/homework-1-2.pdf)
 
 ## Хичээлүүд
 
-- [Өдөр 1 (Бямба): түвшин тогтоох](lessons/01-level-check.md)
-- [Өдөр 2 (Ням): нөхцөл ба давталт](lessons/02-conditions-loops.md)
-- [Өдөр 3 (Даваа): массив](lessons/03-arrays.md)
-- [Өдөр 4 (Мягмар): string](lessons/04-strings.md)
-- [Өдөр 5 (Лхагва): функц ба sort](lessons/05-functions-sort.md)
-- [Хичээл 6 (Пүрэв 12/31): хурд ба том тоо](lessons/06-speed-long-long.md)
-- [Хичээл 7 (Даваа 1/4): vector ба sort](lessons/07-vector-sort.md)
-- [Хичээл 8 (Мягмар 1/5): greedy](lessons/08-greedy.md)
-- [Хичээл 9 (Лхагва 1/6): map, set, multiset](lessons/09-map-set.md)
+- [Хичээл 1: түвшин тогтоох](lessons/01-level-check.md)
+- [Хичээл 2: нөхцөл ба давталт](lessons/02-conditions-loops.md)
+- [Хичээл 3: массив](lessons/03-arrays.md)
+- [Хичээл 4: string](lessons/04-strings.md)
+- [Хичээл 5: функц ба sort](lessons/05-functions-sort.md)
+
+**Дараа үзэх** (суурь бататсаны дараа)
+
+- [Хичээл 6: хурд ба том тоо](lessons/06-speed-long-long.md)
+- [Хичээл 7: vector ба sort](lessons/07-vector-sort.md)
+- [Хичээл 8: greedy](lessons/08-greedy.md)
+- [Хичээл 9: map, set, multiset](lessons/09-map-set.md)
+
+## Кодоо алдахгүйн тулд
+
+1. [OnlineGDB](https://www.onlinegdb.com/online_c++_compiler)-д бүртгүүлж, бодлого бүрээ **Save** хий. Хадгалаагүй код refresh хийхэд алга болж магадгүй.
+2. Дуусмагц кодоо Discord-ын #бодолт сувагт хуул.
+3. Codeforces дээр **Accepted** гарвал зургийг нь хамт явуул.
 
 ## Бусад
 
-- [Багшийн гарын авлага](teacher/README.md)
 - [Кодын загвар](template.cpp)
-- [C++ бодолтууд](solutions/): өөрөө илгээж үзсэний дараа нээнэ
-- [Сурагчийн бодолт, алдааны тэмдэглэл](practice/README.md)
+- [Алдааны тэмдэглэл](practice/README.md)
+- [Бодолтууд](solutions/): **эхлээд өөрөө оролд**, бодолт харж хийсэн бодлого дадлага болохгүй
+- [Багшийн хэсэг](teacher/README.md)
 
 ## Хэрхэн ажиллах вэ
 
